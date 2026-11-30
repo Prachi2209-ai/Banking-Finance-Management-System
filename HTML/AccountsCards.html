@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinEdge - Accounts & Cards</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <link rel="stylesheet" href="../CSS/AccountsCards.css">
+  <link rel="stylesheet" href="../CSS/navigation.css?v=2">
+</head>
+
+<body>
+
+  <div id="sidebar-container"></div>
+
+  <!-- MAIN WRAPPER -->
+
+  <div class="main-wrapper">
+
+
+    <!-- TOP HEADER -->
+
+    <header class="top-header">
+
+      <div class="header-search">
+
+        <i data-lucide="search"></i>
+
+        <input type="search" id="accountSearch" placeholder="Search accounts and cards..." aria-label="Search accounts and cards">
+
+      </div>
+
+
+      <div class="header-actions">
+
+        <button class="icon-btn" aria-label="Notifications">
+          <i data-lucide="bell"></i>
+        </button>
+
+
+        <div class="account-identity" aria-label="Signed-in user">
+          <div class="account-avatar" aria-hidden="true">U</div>
+          <div class="account-identity-details">
+            <span class="account-identity-name">User Name</span>
+            <span class="account-identity-role">Account Holder</span>
+          </div>
+        </div>
+
+      </div>
+
+    </header>
+
+
+    <!-- MAIN CONTENT AREA -->
+
+    <main class="main-content">
+
+
+      <div class="page-header-row">
+
+        <div>
+
+          <h1 class="page-title">Accounts & Cards</h1>
+
+          <p class="page-subtitle">
+            Manage your bank accounts and cards
+          </p>
+
+        </div>
+
+
+        <button class="btn-primary" id="addAccountBtn" type="button">
+
+          <i data-lucide="plus"></i>
+
+          Add Account
+
+        </button>
+
+      </div>
+
+      <p id="storageMessage" class="storage-message" role="status" aria-live="polite" hidden></p>
+
+      <!-- ACCOUNTS SECTION -->
+
+      <section class="section-container">
+
+        <h2 class="section-title">Your Accounts</h2>
+
+
+        <div class="cards-grid" id="accountsGrid" aria-live="polite">
+
+
+          <div class="info-card">
+
+            <div class="card-top">
+
+              <div class="icon-box green-icon">
+                <i data-lucide="layout-grid"></i>
+              </div>
+
+              <i data-lucide="more-vertical" class="more-icon"></i>
+
+            </div>
+
+
+            <span class="card-label">
+              Savings Account
+            </span>
+
+            <div class="card-balance">
+              ₹85,240.00
+            </div>
+
+            <div class="card-subtext">
+              •••• 1234
+            </div>
+
+
+            <div class="card-footer-badge">
+
+              <span class="tag-badge">AMP</span>
+
+              <span class="status-badge green-status">
+                • Active
+              </span>
+
+            </div>
+
+          </div>
+
+
+          <div class="info-card">
+
+            <div class="card-top">
+
+              <div class="icon-box blue-icon">
+                <i data-lucide="layout-grid"></i>
+              </div>
+
+              <i data-lucide="more-vertical" class="more-icon"></i>
+
+            </div>
+
+
+            <span class="card-label">
+              Current Account
+            </span>
+
+            <div class="card-balance">
+              ₹39,260.00
+            </div>
+
+            <div class="card-subtext">
+              •••• 5678
+            </div>
+
+
+            <div class="card-footer-badge text-right">
+
+              <span class="status-badge green-status">
+                • Active
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+        <p id="accountsEmptyMessage" class="empty-message" hidden>No accounts match your search.</p>
+
+      </section>
+
+
+      <!-- CARDS SECTION -->
+
+      <section class="section-container">
+
+        <h2 class="section-title">Your Cards</h2>
+
+
+        <div class="cards-grid" id="bankCardsGrid" aria-live="polite">
+
+
+          <div class="debit-card blue-card">
+
+            <div class="card-brand">
+
+              <i data-lucide="aperture"></i>
+
+              FinEdge
+
+            </div>
+
+
+            <div class="card-number">
+              •••• 4321
+            </div>
+
+
+            <div class="card-details">
+
+
+              <div>
+
+                <span class="card-holder-label">
+                  CARD HOLDER
+                </span>
+
+                <span class="card-holder-name">
+                  Om Gupta
+                </span>
+
+              </div>
+
+
+              <div>
+
+                <span class="card-holder-label">
+                  VALID THRU
+                </span>
+
+                <span class="card-holder-name">
+                  08/28
+                </span>
+
+              </div>
+
+
+              <div class="visa-logo">
+                VISA
+              </div>
+
+            </div>
+
+          </div>
+
+
+          <div class="debit-card purple-card">
+
+            <div class="card-brand">
+
+              <i data-lucide="aperture"></i>
+
+              FinEdge
+
+            </div>
+
+
+            <div class="card-number">
+              •••• 9876
+            </div>
+
+
+            <div class="card-details">
+
+
+              <div>
+
+                <span class="card-holder-label">
+                  CARD HOLDER
+                </span>
+
+                <span class="card-holder-name">
+                  Om Gupta
+                </span>
+
+              </div>
+
+
+              <div>
+
+                <span class="card-holder-label">
+                  VALID THRU
+                </span>
+
+                <span class="card-holder-name">
+                  11/27
+                </span>
+
+              </div>
+
+
+              <div class="mastercard-logo">
+
+                <span class="circle red"></span>
+
+                <span class="circle orange"></span>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+        </div>
+        <p id="cardsEmptyMessage" class="empty-message" hidden>No cards match your search.</p>
+
+      </section>
+
+
+    </main>
+
+  </div>
+
+  <div class="account-modal" id="accountModal" hidden>
+    <section class="account-modal-content" role="dialog" aria-modal="true" aria-labelledby="accountModalTitle">
+      <div class="account-modal-heading">
+        <h2 id="accountModalTitle">Add Account</h2>
+        <button class="modal-close" id="closeAccountModal" type="button" aria-label="Close dialog">×</button>
+      </div>
+      <form id="accountForm">
+        <label for="accountName">Account name
+          <input id="accountName" type="text" maxlength="60" required>
+        </label>
+        <label for="accountType">Account type
+          <select id="accountType" required>
+            <option value="Savings Account">Savings Account</option>
+            <option value="Current Account">Current Account</option>
+          </select>
+        </label>
+        <label for="accountBalance">Balance (₹)
+          <input id="accountBalance" type="number" min="0" step="0.01" required>
+        </label>
+        <label for="accountLastFour">Last four digits
+          <input id="accountLastFour" type="text" inputmode="numeric" pattern="[0-9]{4}"
+            maxlength="4" placeholder="1234" required>
+        </label>
+        <label for="accountBank">Bank/provider (optional)
+          <input id="accountBank" type="text" maxlength="30">
+        </label>
+        <p id="accountError" class="account-error" role="alert"></p>
+        <div class="account-modal-actions">
+          <button class="modal-secondary-btn" id="cancelAccountModal" type="button">Cancel</button>
+          <button class="btn-primary" type="submit">Save Account</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+
+<script src="../JAVASCRIPT/userData.js"></script>
+<script src="../JAVASCRIPT/AccountCards.js"></script>
+<script src="../JAVASCRIPT/common.js"></script>
+</body>
+</html>
