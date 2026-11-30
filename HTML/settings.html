@@ -5,277 +5,175 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Settings</title>
+    <title>Settings | FinEdge</title>
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../CSS/settings.css">
+    <link rel="stylesheet" href="../CSS/navigation.css?v=2">
 </head>
 
 <body>
 
-    <div class="sidebar">
+<div id="sidebar-container"></div>
 
-        <div class="logo">
-            <span>◉</span> FinEdge
+<div class="main">
+
+    <div class="topbar">
+
+        <div class="search-box">
+            <span>⌕</span>
+            <input type="text" placeholder="Search anything...">
         </div>
 
-        <div class="menu">
+        <div class="top-right">
 
-            <a href="dashboard.html">
-                <span>⌂</span> Dashboard
-            </a>
+            <!-- <span>🔔</span> -->
 
-            <a href="accounts.html">
-                <span>▣</span> Accounts & Cards
-            </a>
-
-            <a href="transfer.html">
-                <span>⇄</span> Money Transfer
-            </a>
-
-            <a href="transactions.html">
-                <span>▤</span> Transactions
-            </a>
-
-            <a href="budget.html">
-                <span>▥</span> Budget & Expenses
-            </a>
-
-            <a href="savings.html">
-                <span>◈</span> Savings Goals
-            </a>
-
-            <a href="bills.html">
-                <span>▣</span> Bills & Payments
-            </a>
-
-            <a href="profile.html">
-                <span>◉</span> Profile
-            </a>
-
-            <a href="settings.html" class="active">
-                <span>⚙</span> Settings
-            </a>
+            <div class="account-identity" aria-label="Signed-in user">
+                <div class="account-avatar" aria-hidden="true">U</div>
+                <div class="account-identity-details">
+                    <span class="account-identity-name">User Name</span>
+                    <span class="account-identity-role">Account Holder</span>
+                </div>
+            </div>
 
         </div>
-
-        <a href="login.html" class="logout">
-            <span>↪</span> Logout
-        </a>
 
     </div>
 
 
-    <div class="main">
-
-        <div class="topbar">
-
-            <div class="search-box">
-                <span>⌕</span>
-                <input type="text" placeholder="Search anything...">
-            </div>
-
-            <div class="top-right">
-
-                <span class="notification">🔔</span>
-
-                <div class="user">
-
-                    <div class="user-image">
-                        U
-                    </div>
-
-                    <div class="user-info">
-                        <strong>User Name</strong>
-                        <small>User</small>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
+    <div class="heading">
+        <h1>Settings</h1>
+        <p>Manage your account preferences and settings</p>
+    </div>
 
 
-        <div class="heading">
-
-            <h1>Settings</h1>
-            <p>Manage your account preferences and settings</p>
-
-        </div>
+    <div class="settings-box">
 
 
-        <div class="settings-box">
+        <nav class="settings-menu" aria-label="Settings sections">
+            <button class="setting-option selected" type="button" aria-pressed="true" aria-controls="general-panel">General</button>
+            <button class="setting-option" type="button" aria-pressed="false" aria-controls="notifications-panel">Notifications</button>
+            <button class="setting-option" type="button" aria-pressed="false" aria-controls="security-panel">Security</button>
+            <button class="setting-option" type="button" aria-pressed="false" aria-controls="language-panel">Language</button>
+        </nav>
 
-            <div class="settings-menu">
-
-                <div class="setting-option selected">
-                    <span>⚙</span>
-                    General
-                </div>
-
-                <div class="setting-option">
-                    <span>🔔</span>
-                    Notifications
-                </div>
-
-                <div class="setting-option">
-                    <span>🔒</span>
-                    Security
-                </div>
-
-                <div class="setting-option">
-                    <span>🌐</span>
-                    Language
-                </div>
-
-            </div>
-
-
-            <div class="settings-content">
-
+        <div class="settings-content">
+            <section id="general-panel" class="settings-panel">
                 <h2>General Settings</h2>
-                <p class="section-text">
-                    Manage your basic account preferences.
-                </p>
-
-
-                <!-- Bootstrap is used here for responsive layout -->
-
+                <p class="section-text">Manage your currency and appearance preferences.</p>
                 <div class="row g-3">
-
                     <div class="col-md-6">
-
-                        <div class="setting-group">
-
-                            <label>Language</label>
-
-                            <select>
-                                <option>English</option>
-                                <option>Hindi</option>
-                            </select>
-
-                        </div>
-
+                        <label for="settings-currency">Currency</label>
+                        <select id="settings-currency" name="currency">
+                            <option value="INR">Indian Rupee (₹)</option>
+                            <option value="USD">US Dollar ($)</option>
+                        </select>
                     </div>
-
-
                     <div class="col-md-6">
-
-                        <div class="setting-group">
-
-                            <label>Currency</label>
-
-                            <select>
-                                <option>Indian Rupee (₹)</option>
-                                <option>US Dollar ($)</option>
-                            </select>
-
-                        </div>
-
+                        <label for="settings-theme">Theme</label>
+                        <select id="settings-theme" name="theme">
+                            <option value="light">Light</option>
+                            <option value="dark">Dark</option>
+                        </select>
                     </div>
-
-
-                    <div class="col-md-6">
-
-                        <div class="setting-group">
-
-                            <label>Theme</label>
-
-                            <select>
-                                <option>Light</option>
-                                <option>Dark</option>
-                            </select>
-
-                        </div>
-
-                    </div>
-
-
-                    <div class="col-md-6">
-
-                        <div class="setting-group">
-
-                            <label>Date Format</label>
-
-                            <select>
-                                <option>DD/MM/YYYY</option>
-                                <option>MM/DD/YYYY</option>
-                            </select>
-
-                        </div>
-
-                    </div>
-
                 </div>
+            </section>
 
-
+            <section id="notifications-panel" class="settings-panel" hidden>
+                <h2>Notifications</h2>
+                <p class="section-text">Choose which account updates you want to receive.</p>
                 <div class="notification-section">
-
-                    <h2>Notifications</h2>
-
-
                     <div class="notification-item">
-
                         <div>
                             <strong>Email Notifications</strong>
                             <p>Receive account updates through email.</p>
                         </div>
-
-                        <label class="switch">
-                            <input type="checkbox" checked>
-                            <span class="slider"></span>
+                        <label class="switch" for="settings-email-notifications">
+                            <input id="settings-email-notifications" name="emailNotifications" type="checkbox" checked>
+                            <span></span>
                         </label>
-
                     </div>
-
-
                     <div class="notification-item">
-
                         <div>
                             <strong>SMS Notifications</strong>
                             <p>Receive important updates through SMS.</p>
                         </div>
-
-                        <label class="switch">
-                            <input type="checkbox" checked>
-                            <span class="slider"></span>
+                        <label class="switch" for="settings-sms-notifications">
+                            <input id="settings-sms-notifications" name="smsNotifications" type="checkbox" checked>
+                            <span></span>
                         </label>
-
                     </div>
-
-
                     <div class="notification-item">
-
                         <div>
                             <strong>Security Alerts</strong>
                             <p>Receive alerts about account security.</p>
                         </div>
-
-                        <label class="switch">
-                            <input type="checkbox" checked>
-                            <span class="slider"></span>
+                        <label class="switch" for="settings-security-alerts">
+                            <input id="settings-security-alerts" name="securityAlerts" type="checkbox" checked>
+                            <span></span>
                         </label>
-
                     </div>
-
                 </div>
+            </section>
 
-
-                <div class="save-area">
-
-                    <button class="save-btn">
-                        Save Changes
-                    </button>
-
+            <section id="security-panel" class="settings-panel" hidden>
+                <h2>Security</h2>
+                <p class="section-text">Manage extra protections for your account.</p>
+                <div class="notification-item">
+                    <div>
+                        <strong>Two-Factor Authentication</strong>
+                        <p>Require an extra verification step when signing in.</p>
+                    </div>
+                    <label class="switch" for="settings-two-factor">
+                        <input id="settings-two-factor" name="twoFactor" type="checkbox">
+                        <span></span>
+                    </label>
                 </div>
+                <div class="notification-item">
+                    <div>
+                        <strong>New Sign-In Alerts</strong>
+                        <p>Get notified when your account is accessed on a new device.</p>
+                    </div>
+                    <label class="switch" for="settings-signin-alerts">
+                        <input id="settings-signin-alerts" name="signInAlerts" type="checkbox" checked>
+                        <span></span>
+                    </label>
+                </div>
+            </section>
 
+            <section id="language-panel" class="settings-panel" hidden>
+                <h2>Language &amp; Region</h2>
+                <p class="section-text">Choose the language and date format used in your account.</p>
+                <div class="row g-3">
+                    <div class="col-md-6">
+                        <label for="settings-language">Language</label>
+                        <select id="settings-language" name="language">
+                            <option value="English">English</option>
+                            <option value="Hindi">Hindi</option>
+                        </select>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="settings-date-format">Date Format</label>
+                        <select id="settings-date-format" name="dateFormat">
+                            <option value="DD/MM/YYYY">DD/MM/YYYY</option>
+                            <option value="MM/DD/YYYY">MM/DD/YYYY</option>
+                        </select>
+                    </div>
+                </div>
+            </section>
+            <div class="save">
+                <button id="save-settings" type="button">Save Changes</button>
+                <p class="save-status" aria-live="polite"></p>
             </div>
 
         </div>
 
     </div>
 
+</div>
+<script src="../JAVASCRIPT/userData.js"></script>
+<script src="../JAVASCRIPT/common.js"></script>
+<script src="../JAVASCRIPT/setting.js"></script>
 </body>
-
 </html>
